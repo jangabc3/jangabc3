@@ -28,7 +28,7 @@
 
 <table>
   <tr>
-    <td width="320" align="center" valign="middle"><a href="https://github.com/likelion-backendschool-9th/pawmento"><img src="assets/pawmento-banner.png" alt="PawMento — 반려동물 추억 기록 서비스" width="320" height="160" /></a></td>
+    <td width="320" align="center" valign="middle"><a href="https://github.com/likelion-backendschool-9th/pawmento"><img src="assets/pawmento-cover.png" alt="PawMento — 반려동물 추억 기록 서비스" width="320" height="160" /></a></td>
     <td valign="middle">
       <b><a href="https://github.com/likelion-backendschool-9th/pawmento">PawMento · 포멘토</a></b> <sub>2026.11 ~ 12 · 5인 팀</sub><br />
       반려동물과의 하루를 사진, 음성, 글로 남기는 기록 서비스<br />

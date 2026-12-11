@@ -68,7 +68,7 @@
   </tr>
   <tr>
     <td align="center"><sub><a href="https://github.com/dawn-guys/showmoa-backend">GitHub ↗</a> · <a href="https://jangabc3.tistory.com/191">개발 회고 ↗</a></sub></td>
-    <td align="center"><sub><a href="https://ddobaki.vercel.app/">서비스 ↗</a> · <a href="https://github.com/jangabc3/ddobaki">GitHub ↗</a></sub></td>
+    <td align="center"><sub><a href="https://github.com/jangabc3/ddobaki">GitHub ↗</a> · <a href="https://ddobaki.vercel.app/">서비스 ↗</a></sub></td>
   </tr>
 </table>
 

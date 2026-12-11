@@ -28,44 +28,29 @@
 
 <table>
   <tr>
-    <td width="100%" align="center" valign="middle"><a href="https://github.com/likelion-backendschool-9th/pawmento"><img src="https://raw.githubusercontent.com/likelion-backendschool-9th/pawmento/develop/docs/Frontend/brand/pawmento-logo.webp" alt="PawMento — 반려동물 추억 기록 서비스" width="240" /></a></td>
+    <td width="33%" align="center"><a href="https://github.com/likelion-backendschool-9th/pawmento"><img src="assets/pawmento-banner.png" alt="PawMento — 반려동물 추억 기록 서비스" width="260" height="130" /></a></td>
+    <td width="33%" align="center"><a href="https://showmoa.vercel.app/"><img src="https://github.com/user-attachments/assets/5e6905dd-215c-4a46-b209-1d4ce1ba1ac7" alt="Showmoa — 공연 탐색 서비스" width="260" height="130" /></a></td>
+    <td width="33%" align="center"><a href="https://linker.newlecture.com/feed"><img src="https://github.com/user-attachments/assets/fbfdb319-2e04-40ab-8e71-ee83eab90139" alt="Linker — 개발자 협업 플랫폼" width="260" height="130" /></a></td>
   </tr>
   <tr>
-    <td align="center"><b><a href="https://github.com/likelion-backendschool-9th/pawmento">PawMento · 포멘토</a></b> <sub>(2026.11 ~ 2026.12 · 5인 팀)</sub></td>
+    <td align="center"><b><a href="https://github.com/likelion-backendschool-9th/pawmento">PawMento · 포멘토</a></b><br /><sub>2026.11 ~ 12 · 5인 팀</sub></td>
+    <td align="center"><b><a href="https://showmoa.vercel.app/">Showmoa · 쇼모아</a></b><br /><sub>2026.08 ~ 10 · 4인 팀</sub></td>
+    <td align="center"><b><a href="https://linker.newlecture.com/feed">Linker · 링커</a></b><br /><sub>2026.10 ~ 11 · 5인 팀</sub></td>
   </tr>
   <tr>
-    <td align="center"><b>반려동물과의 하루를 사진, 음성, 글로 남기는 기록 서비스</b><br /><sub><b>담당</b> · 산책 기록(GPS) · 추억 지도</sub></td>
+    <td align="center">반려동물 추억 기록 서비스<br /><sub><b>담당</b> · 산책 기록(GPS) · 추억 지도</sub></td>
+    <td align="center">공연 정보 검색 서비스<br /><sub><b>담당</b> · 회원 인증 · 공연 검색 API</sub></td>
+    <td align="center">개발자 협업 플랫폼<br /><sub><b>담당</b> · 이슈 · 보드 · 캘린더</sub></td>
   </tr>
   <tr>
-    <td align="center"><img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img alt="JPA" src="https://img.shields.io/badge/JPA-59666C?style=flat-square" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/likelion-backendschool-9th/pawmento">GitHub ↗</a></td>
-  </tr>
-</table>
-
-<br />
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="middle"><a href="https://showmoa.vercel.app/"><img src="https://github.com/user-attachments/assets/5e6905dd-215c-4a46-b209-1d4ce1ba1ac7" alt="Showmoa — 공연 탐색 서비스" width="400" height="200" /></a></td>
-    <td width="50%" align="center" valign="middle"><a href="https://linker.newlecture.com/feed"><img src="https://github.com/user-attachments/assets/fbfdb319-2e04-40ab-8e71-ee83eab90139" alt="Linker — 개발자 협업 플랫폼" width="400" height="200" /></a></td>
-  </tr>
-  <tr>
-    <td align="center"><b><a href="https://showmoa.vercel.app/">Showmoa · 쇼모아</a></b></td>
-    <td align="center"><b><a href="https://linker.newlecture.com/feed">Linker · 링커</a></b></td>
-  </tr>
-  <tr>
-    <td align="center"><b>흩어진 공연 정보를 한곳에서 찾는 서비스</b><br /><sub><b>담당</b> · 회원 인증 · 공연 검색 API</sub></td>
-    <td align="center"><b>개발자의 기록과 협업을 연결하는 플랫폼</b><br /><sub><b>담당</b> · 이슈 · 보드 · 캘린더 구현</sub></td>
-  </tr>
-  <tr>
+    <td align="center"><img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /></td>
     <td align="center"><img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img alt="JPA" src="https://img.shields.io/badge/JPA-59666C?style=flat-square" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /></td>
     <td align="center"><img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/dawn-guys/showmoa-backend">GitHub ↗</a> · <a href="https://jangabc3.tistory.com/191">개발 회고 ↗</a></td>
-    <td align="center"><a href="https://github.com/likelion-backendschool-9th/Linker">GitHub ↗</a> · <a href="https://jangabc3.tistory.com/215">개발 회고 ↗</a></td>
+    <td align="center"><a href="https://github.com/likelion-backendschool-9th/pawmento">GitHub ↗</a></td>
+    <td align="center"><a href="https://github.com/dawn-guys/showmoa-backend">GitHub ↗</a> · <a href="https://jangabc3.tistory.com/191">회고 ↗</a></td>
+    <td align="center"><a href="https://github.com/likelion-backendschool-9th/Linker">GitHub ↗</a> · <a href="https://jangabc3.tistory.com/215">회고 ↗</a></td>
   </tr>
 </table>
 
@@ -73,9 +58,9 @@
 
 ## 🎓 Education
 
-> **2026.06 ~ 2026.12**<br />
-> **멋쟁이사자처럼 | 백엔드 부트캠프 26기** — Java & Spring<br />
-> Spring Boot·JPA 기반 백엔드 과정 수료, 팀 프로젝트 3건(링커, PawMento 등) 개발
+**멋쟁이사자처럼 | 백엔드 부트캠프 26기** · Java & Spring
+- 2026.06 ~ 2026.12 수료
+- Spring Boot·JPA 기반 백엔드 과정, 팀 프로젝트 3건(링커, PawMento 등) 개발
 
 ## 📬 Contact
 

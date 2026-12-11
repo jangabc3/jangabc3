@@ -58,8 +58,8 @@
 
 ## 🎓 Education
 
+**2026.06 ~ 2026.12 수료**<br />
 **멋쟁이사자처럼 | 백엔드 부트캠프 26기** · Java & Spring
-- 2026.06 ~ 2026.12 수료
 - Spring Boot·JPA 기반 백엔드 과정, 팀 프로젝트 3건(링커, PawMento 등) 개발
 
 ## 📬 Contact

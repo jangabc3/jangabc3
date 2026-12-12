@@ -39,8 +39,8 @@
     <td align="center"><b><a href="https://linker.newlecture.com/feed">Linker · 링커</a></b><br /><sub>2026.10 ~ 11 · 5인 팀 · 풀스택</sub></td>
   </tr>
   <tr>
-    <td align="center">사진·목소리·산책으로 남기는 반려동물 기록 서비스<br /><sub><b>담당</b> · 공공데이터 정보 지도 · 산책 기록 (API·화면)</sub></td>
-    <td align="center">개발자의 기록과 협업을 잇는 플랫폼<br /><sub><b>담당</b> · 이슈 · 보드 · 캘린더 · GitHub 이슈 연동</sub></td>
+    <td align="center">사진·목소리·산책으로 남기는 반려동물 기록 서비스<br /><sub><b>담당</b> · 공공데이터 정보 지도 · 산책 기록 (API·화면)<br /><b>기여</b> · PR 118건 머지 · 지도·산책 API 19개</sub></td>
+    <td align="center">개발자의 기록과 협업을 잇는 플랫폼<br /><sub><b>담당</b> · 이슈 · 보드 · 캘린더 · GitHub 이슈 연동<br /><b>기여</b> · PR 45건 머지 · 이슈·보드 API 14개</sub></td>
   </tr>
   <tr>
     <td align="center"><sub>정부 서버 시간 초과·504에도 재시도·전체 검증으로 <b>1.6만 곳</b> 반영<br />지역별 장소 수 집계 응답 <b>1,047ms → 153ms (85%↓)</b></sub></td>
@@ -66,8 +66,8 @@
     <td align="center"><b><a href="https://ddobaki.vercel.app/">Ddobaki · 또박이</a></b><br /><sub>2026.08 ~ 11 · 1인 개발</sub></td>
   </tr>
   <tr>
-    <td align="center">흩어진 공연 정보를 한곳에서 찾는 서비스<br /><sub><b>담당</b> · 회원 인증 전체 (JWT·소셜 로그인) · 공연 검색 API</sub></td>
-    <td align="center">어려운 안내문을 사진으로 쉽게 정리하는 서비스<br /><sub><b>담당</b> · 기획 · 화면 · 백엔드 · 배포 (1인)</sub></td>
+    <td align="center">흩어진 공연 정보를 한곳에서 찾는 서비스<br /><sub><b>담당</b> · 회원 인증 전체 (JWT·소셜 로그인) · 공연 검색 API<br /><b>기여</b> · PR 32건 머지 · 인증·회원·공연 API 17개</sub></td>
+    <td align="center">어려운 안내문을 사진으로 쉽게 정리하는 서비스<br /><sub><b>담당</b> · 기획 · 화면 · 백엔드 · 배포 (1인)<br /><b>기여</b> · 커밋 29건 전부 직접 작성</sub></td>
   </tr>
   <tr>
     <td align="center"><sub>동시 요청 100개로 뚫리던 잠금 차단, 비밀번호 대조 <b>100회 → 5회</b><br />운영에서 깨진 소셜 로그인을 <b>PKCE</b>로 복구</sub></td>
@@ -87,7 +87,7 @@
 
 ## 🎓 Education
 
-**2026.06 ~ 2026.12 수료**<br />
+**2026.07 ~ 2026.12 수료**<br />
 **멋쟁이사자처럼 | 백엔드 부트캠프 26기** · Java & Spring
 - Spring Boot·JPA 기반 백엔드 과정, 팀 프로젝트 3건(링커, PawMento 등) 개발
 

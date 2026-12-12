@@ -5,8 +5,6 @@
   <a href="https://jangabc3.tistory.com/"><img src="https://img.shields.io/badge/Tistory-FF5544?style=flat-square&logo=tistory&logoColor=white" alt="Tistory" /></a>
 </p>
 
-<br />
-
 <p align="center">
   <b>인증부터 외부 장애까지, 실패를 직접 재현하며 파고드는 백엔드 개발자</b><br />
   <sub>동작하는 코드에도 질문을 던지고, 문제를 해결한 과정과 이유를 기록합니다.<br />사용자가 마주할 예외까지 생각하는 백엔드 개발자로 성장 중입니다.</sub>
@@ -15,8 +13,6 @@
 <br />
 
 ## 🛠 Tech Stack
-
-<sub>프로젝트에서 직접 쓴 기술만 적었습니다.</sub>
 
 <table>
   <tr><td>Backend</td><td><img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img alt="Spring Security" src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" /> <img alt="Spring Data JPA" src="https://img.shields.io/badge/Spring%20Data%20JPA-59666C?style=flat-square" /></td></tr>

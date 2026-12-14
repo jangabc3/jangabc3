@@ -39,7 +39,7 @@
     <td align="center">개발자의 기록과 협업을 잇는 플랫폼<br /><sub><b>담당</b> · 이슈 · 보드 · 캘린더 · GitHub 이슈 연동</sub></td>
   </tr>
   <tr>
-    <td align="center"><sub>정부 API 호출이 3.4% 실패해도 1.6만 곳을 <b>빠짐없이</b> 동기화<br />지역별 장소 수 집계 응답 <b>1,047ms → 153ms (85%↓)</b></sub></td>
+    <td align="center"><sub>지도 데이터 17,502건 지역별 집계 응답 <b>1,047ms → 153ms (85% 단축)</b><br />산책 시작 동시 요청 8건씩 5회 검증, <b>중복 생성 0건</b></sub></td>
     <td align="center"><sub>재시도·응답 유실에도 GitHub 이슈 <b>중복 생성 0건</b><br />이슈 작성 중 보드 전체 조회 <b>4회 → 0회</b></sub></td>
   </tr>
   <tr>
@@ -47,7 +47,7 @@
     <td align="center"><img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img alt="JPA" src="https://img.shields.io/badge/JPA-59666C?style=flat-square" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /></td>
   </tr>
   <tr>
-    <td align="center"><sub><a href="https://github.com/likelion-backendschool-9th/pawmento">GitHub ↗</a></sub></td>
+    <td align="center"><sub><a href="https://github.com/likelion-backendschool-9th/pawmento">GitHub ↗</a> · <a href="https://jangabc3.tistory.com/251">개발 회고 ↗</a> · <a href="https://github.com/likelion-backendschool-9th/pawmento/pulls?q=is%3Apr+author%3Ajangabc3">담당 PR ↗</a></sub></td>
     <td align="center"><sub><a href="https://github.com/likelion-backendschool-9th/Linker">GitHub ↗</a> · <a href="https://jangabc3.tistory.com/215">개발 회고 ↗</a></sub></td>
   </tr>
 </table>

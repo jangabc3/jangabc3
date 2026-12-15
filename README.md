@@ -47,8 +47,8 @@
     <td align="center"><img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img alt="JPA" src="https://img.shields.io/badge/JPA-59666C?style=flat-square" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /></td>
   </tr>
   <tr>
-    <td align="center"><sub><a href="https://github.com/likelion-backendschool-9th/pawmento">GitHub ↗</a> · <a href="https://jangabc3.tistory.com/251">개발 회고 ↗</a></sub></td>
-    <td align="center"><sub><a href="https://github.com/likelion-backendschool-9th/Linker">GitHub ↗</a> · <a href="https://jangabc3.tistory.com/215">개발 회고 ↗</a></sub></td>
+    <td align="center"><sub><a href="https://github.com/likelion-backendschool-9th/pawmento">GitHub ↗</a> · <a href="https://pawmento.newlecture.com/">서비스 ↗</a> · <a href="https://jangabc3.tistory.com/251">개발 회고 ↗</a></sub></td>
+    <td align="center"><sub><a href="https://github.com/likelion-backendschool-9th/Linker">GitHub ↗</a> · <a href="https://linker.newlecture.com/">서비스 ↗</a> · <a href="https://jangabc3.tistory.com/215">개발 회고 ↗</a></sub></td>
   </tr>
 </table>
 
@@ -74,7 +74,7 @@
     <td align="center"><img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img alt="OpenAI API" src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" /></td>
   </tr>
   <tr>
-    <td align="center"><sub><a href="https://github.com/dawn-guys/showmoa-backend">GitHub ↗</a> · <a href="https://jangabc3.tistory.com/191">개발 회고 ↗</a></sub></td>
+    <td align="center"><sub><a href="https://github.com/dawn-guys/showmoa-backend">GitHub ↗</a> · <a href="https://showmoa.vercel.app/">서비스 ↗</a> · <a href="https://jangabc3.tistory.com/191">개발 회고 ↗</a></sub></td>
     <td align="center"><sub><a href="https://github.com/jangabc3/ddobaki">GitHub ↗</a> · <a href="https://ddobaki.vercel.app/">서비스 ↗</a></sub></td>
   </tr>
 </table>

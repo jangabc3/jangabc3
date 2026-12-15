@@ -27,11 +27,11 @@
 
 <table>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/likelion-backendschool-9th/pawmento"><img src="assets/pawmento-main.png" alt="PawMento — 반려동물 추억 기록 서비스" width="400" height="200" /></a></td>
+    <td width="50%" align="center"><a href="https://pawmento.newlecture.com/"><img src="assets/pawmento-main.png" alt="PawMento — 반려동물 추억 기록 서비스" width="400" height="200" /></a></td>
     <td width="50%" align="center"><a href="https://linker.newlecture.com/feed"><img src="https://github.com/user-attachments/assets/fbfdb319-2e04-40ab-8e71-ee83eab90139" alt="Linker — 개발자 협업 플랫폼" width="400" height="200" /></a></td>
   </tr>
   <tr>
-    <td align="center"><b><a href="https://github.com/likelion-backendschool-9th/pawmento">PawMento · 포멘토</a></b><br /><sub>2026.11 ~ 12 · 5인 팀 · 풀스택</sub></td>
+    <td align="center"><b><a href="https://pawmento.newlecture.com/">PawMento · 포멘토</a></b><br /><sub>2026.11 ~ 12 · 5인 팀 · 풀스택</sub></td>
     <td align="center"><b><a href="https://linker.newlecture.com/feed">Linker · 링커</a></b><br /><sub>2026.10 ~ 11 · 5인 팀 · 풀스택</sub></td>
   </tr>
   <tr>

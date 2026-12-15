@@ -47,7 +47,7 @@
     <td align="center"><img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img alt="JPA" src="https://img.shields.io/badge/JPA-59666C?style=flat-square" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /></td>
   </tr>
   <tr>
-    <td align="center"><sub><a href="https://github.com/likelion-backendschool-9th/pawmento">GitHub ↗</a> · <a href="https://jangabc3.tistory.com/251">개발 회고 ↗</a> · <a href="https://github.com/likelion-backendschool-9th/pawmento/pulls?q=is%3Apr+author%3Ajangabc3">담당 PR ↗</a></sub></td>
+    <td align="center"><sub><a href="https://github.com/likelion-backendschool-9th/pawmento">GitHub ↗</a> · <a href="https://jangabc3.tistory.com/251">개발 회고 ↗</a></sub></td>
     <td align="center"><sub><a href="https://github.com/likelion-backendschool-9th/Linker">GitHub ↗</a> · <a href="https://jangabc3.tistory.com/215">개발 회고 ↗</a></sub></td>
   </tr>
 </table>

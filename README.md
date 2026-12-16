@@ -40,7 +40,7 @@
   </tr>
   <tr>
     <td align="center"><sub>로컬 테스트 데이터 17,502건 지역별 집계 응답 <b>1,047ms → 153ms (85% 단축)</b><br />산책 시작 동시 요청 8건씩 5회 검증, <b>중복 생성 0건</b></sub></td>
-    <td align="center"><sub>같은 요청을 10회 재시도해도 GitHub 이슈 <b>중복 생성 0건</b><br />이슈 작성 중 보드 전체 조회 <b>4회 → 0회</b></sub></td>
+    <td align="center"><sub>같은 요청을 10회 재시도해도 GitHub 이슈 <b>중복 생성 0건</b><br />이슈 1건 생성 시 GitHub 보드 전체 스캔 <b>4회 → 0회</b></sub></td>
   </tr>
   <tr>
     <td align="center"><img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img alt="JPA" src="https://img.shields.io/badge/JPA-59666C?style=flat-square" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /></td>

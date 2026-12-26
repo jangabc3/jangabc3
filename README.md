@@ -63,7 +63,7 @@
   </tr>
   <tr>
     <td align="center">공연 정보 검색·저장 서비스<br /><sub><b>담당</b> · JWT 인증·소셜 로그인 · 회원 탈퇴 · 공연 검색 API</sub></td>
-    <td align="center">어려운 안내문을 사진으로 쉽게 정리하는 서비스<br /><sub><b>담당</b> · 기획 · 화면 · 백엔드 · 배포 (1인)</sub></td>
+    <td align="center">사진 한 장으로 끝내는 쉬운 안내문 해설 서비스<br /><sub><b>담당</b> · 기획 · 화면 · 백엔드 · 배포 (1인)</sub></td>
   </tr>
   <tr>
     <td align="center"><sub>탈퇴 요청 100건이 동시에 들어와도 비밀번호 검증을 <b>5회로 제한</b><br />배포 환경의 구글·카카오 로그인 실패를 <b>PKCE</b>로 해결</sub></td>
